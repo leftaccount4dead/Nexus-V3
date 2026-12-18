@@ -1,0 +1,29 @@
+# --- secrets / local credentials -------------------------------------------
+.env
+.env.*
+!.env.example
+config.json
+tracker/tokens.txt
+
+# --- runtime state (contains tokens, ids, logs, caches, exports) -----------
+data/
+tracker/*.db
+tracker/watch.txt
+
+# --- local virtual envs & tool caches --------------------------------------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.log
+.DS_Store
+
+# --- not published: local dev/reference material --------------------------
+# tests/ and examples/ are kept locally only; the published repo has just the
+# files needed to run the bot.
+tests/
+examples/
+requirements-dev.txt
