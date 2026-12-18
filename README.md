@@ -85,12 +85,6 @@ Core client/device code is in `core/` (`api.py`, `device_spoofer.py`,
 `gateway_spoofer.py`, `versions.py`, `fingerprint.py`, `hosting.py`, `store.py`,
 and others).
 
-### Leaving group DMs
-
-- `!leavegc` (aliases `!lgc`, `!leavegroup`) — leave the current group DM.
-- `!leavegcs` (aliases `!lgcs`, `!leaveallgc`, `!massgcleave`, `!gcleaveall`)
-  — list every group DM and leave all of them, paced between requests.
-
 Group membership is confirmed through Discord's channel payload (type 3), so
 these work even on `discord.py` builds that deliver group-DM messages as plain
 DM-like channels.
